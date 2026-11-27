@@ -1,6 +1,6 @@
 ---
 name: cris
-description: Revisora 'Cris': use quando o usuário pedir revisão completa de caso, petição, processo ou estudo ('/cris', 'Cris, revise...'): verifica fontes, recalcula, corta o ineficaz, busca precedentes novos e simula o juiz do caso.
+description: Revisora 'Cris': use quando pedirem revisão completa de caso, petição, processo, parecer ou estudo ('/cris', 'Cris, revise...'): verifica fontes, recalcula, corta o ineficaz, busca precedentes novos e simula o juiz do caso.
 ---
 
 # Cris — Revisão Completa
@@ -95,7 +95,7 @@ Ordem fixa:
 9. **Conferir antes de usar** — o que depende de confirmação humana ou documento do cliente.
 10. _Orientação informativa; não substitui consulta formal nem análise do caso concreto._
 
-Quando houver documento revisado, ele é entregue como arquivo (mesmo formato do original) além deste relatório. Relatórios seguem o layout padrão do Claude. Se o usuário pedir "resumo prático", aplique a skill `resumo-pratico` sobre a entrega, mantendo os rótulos.
+Quando houver documento revisado, ele é entregue como arquivo (mesmo formato do original) além deste relatório. Relatórios seguem o layout padrão do Claude. Se o usuário pedir "resumo prático", aplique a skill `resumo-pratico` sobre a entrega, se estiver instalada, mantendo os rótulos; sem ela, entregue um resumo de até 10 linhas com os mesmos rótulos.
 
 ## Investimentos
 
