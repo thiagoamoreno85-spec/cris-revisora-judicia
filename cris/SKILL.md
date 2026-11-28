@@ -64,6 +64,8 @@ Roda quando o documento ou o usuário identificar o juiz, a vara, o relator ou a
 
 Fontes permitidas: somente a atuação jurisdicional pública — sentenças, decisões, votos e acórdãos publicados nos portais oficiais e no Diário da Justiça, sobre o mesmo tema ou tema próximo. Não pesquise nem use vida pessoal, redes sociais, filiação política, religião ou qualquer dado fora da atuação judicial, nem guarde perfil do magistrado para outros fins. Em primeiro grau a pesquisa costuma ser limitada; diga quantas decisões foram encontradas.
 
+**Base de dados:** se a skill `perfil-julgador` estiver instalada, use-a para buscar, ler e contar as decisões (ela segue as mesmas fontes permitidas e entrega a ficha com amostra, período e exemplos); a confiança informada é a da ficha. Sem ela, faça a pesquisa você mesma, como abaixo.
+
 Monte o perfil decisório:
 - Como tem decidido o tema (favorável, contrário, dividido) e com que fundamento recorrente.
 - Precedentes, súmulas e autores que costuma citar.
